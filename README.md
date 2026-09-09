@@ -1,5 +1,7 @@
 # Salience
 
+A software prototype by [John Finnerty](https://www.johnfinnerty.co.nz/about-john-finnerty.html), a Christchurch, New Zealand software developer and technology consultant. See the [Salience project notes](https://finnerty.me/projects/salience.html) for context and prototype screenshots.
+
 Salience is an in-development, local-first Android and web prototype for structured personal wellbeing records. It explores daily check-ins, sleep and journal records, reminders, trend summaries, user-controlled exports, and a compact Android home-screen widget.
 
 ## Status and boundaries
