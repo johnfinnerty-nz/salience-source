@@ -16,7 +16,7 @@
     "android:lint": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/lint-android.ps1"
   },
   "dependencies": {
-    "@capacitor/android": "^8.4.0",
+    "@capacitor/android": "^8.4.3",
     "@capacitor/core": "^8.4.0",
     "@capacitor/filesystem": "^8.1.2",
     "@capacitor/local-notifications": "^8.2.0",
